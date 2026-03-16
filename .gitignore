@@ -1,0 +1,23 @@
+# SQL Server temporary files
+*.log
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# SQL Server Management Studio
+*.sqlproj.user
+*.dbmdl
+
+# Backup / exports
+*.bacpac
+*.dacpac
+
+# Local environment
+.env
